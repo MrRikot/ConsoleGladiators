@@ -15,6 +15,9 @@ namespace ConsoleBank
             int countHits = 0;
             string name1, name2, buf;
 
+            //Название окна
+            Console.Title = "Гладиаторские бои";
+
             Console.Write("Введите имя: ");
             name1 = Console.ReadLine();
             Console.Write("Введите здоровье: ");
@@ -70,7 +73,7 @@ namespace ConsoleBank
             }
 
 
-            Console.ReadKey();  //Остановить окно консоли
+            Console.ReadKey();
         }
     }
 }
