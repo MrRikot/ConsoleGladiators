@@ -1,0 +1,15 @@
+C:\Users\mrrik\OneDrive\Рабочий стол\MDK.01.01\344\GladBrawl\bin\Debug\net10.0\GladBrawl.exe
+C:\Users\mrrik\OneDrive\Рабочий стол\MDK.01.01\344\GladBrawl\bin\Debug\net10.0\GladBrawl.deps.json
+C:\Users\mrrik\OneDrive\Рабочий стол\MDK.01.01\344\GladBrawl\bin\Debug\net10.0\GladBrawl.runtimeconfig.json
+C:\Users\mrrik\OneDrive\Рабочий стол\MDK.01.01\344\GladBrawl\bin\Debug\net10.0\GladBrawl.dll
+C:\Users\mrrik\OneDrive\Рабочий стол\MDK.01.01\344\GladBrawl\bin\Debug\net10.0\GladBrawl.pdb
+C:\Users\mrrik\OneDrive\Рабочий стол\MDK.01.01\344\GladBrawl\obj\Debug\net10.0\GladBrawl.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mrrik\OneDrive\Рабочий стол\MDK.01.01\344\GladBrawl\obj\Debug\net10.0\GladBrawl.AssemblyInfoInputs.cache
+C:\Users\mrrik\OneDrive\Рабочий стол\MDK.01.01\344\GladBrawl\obj\Debug\net10.0\GladBrawl.AssemblyInfo.cs
+C:\Users\mrrik\OneDrive\Рабочий стол\MDK.01.01\344\GladBrawl\obj\Debug\net10.0\GladBrawl.csproj.CoreCompileInputs.cache
+C:\Users\mrrik\OneDrive\Рабочий стол\MDK.01.01\344\GladBrawl\obj\Debug\net10.0\GladBrawl.dll
+C:\Users\mrrik\OneDrive\Рабочий стол\MDK.01.01\344\GladBrawl\obj\Debug\net10.0\refint\GladBrawl.dll
+C:\Users\mrrik\OneDrive\Рабочий стол\MDK.01.01\344\GladBrawl\obj\Debug\net10.0\GladBrawl.pdb
+C:\Users\mrrik\OneDrive\Рабочий стол\MDK.01.01\344\GladBrawl\obj\Debug\net10.0\GladBrawl.genruntimeconfig.cache
+C:\Users\mrrik\OneDrive\Рабочий стол\MDK.01.01\344\GladBrawl\obj\Debug\net10.0\ref\GladBrawl.dll
+C:\Users\mrrik\OneDrive\Рабочий стол\MDK.01.01\344\GladBrawl\obj\Debug\net10.0\GladBrawl.csproj.Up2Date
