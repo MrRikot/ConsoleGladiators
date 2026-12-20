@@ -17,25 +17,60 @@ namespace ConsoleBank
 
             //Название окна
             Console.Title = "Гладиаторские бои";
+            Console.ForegroundColor = ConsoleColor.DarkBlue;
 
             Console.Write("Введите имя: ");
             name1 = Console.ReadLine();
             Console.Write("Введите здоровье: ");
             buf = Console.ReadLine();
-            health1 = Convert.ToDouble(buf);
+            try
+            {
+                health1 = Convert.ToDouble(buf);
+            }
+            catch (FormatException)
+            {
+                Console.Write("Вы ввели некоректные данные");
+                Console.ReadKey();
+                return;
+            }
             Console.Write("Введите процент защиты: ");
             buf = Console.ReadLine();
-            armor1 = Convert.ToDouble(buf);
+            try
+            {
+                armor1 = Convert.ToDouble(buf);
+            }
+            catch
+            {
+                Console.Write("Вы ввели некоректные данные");
+                return;
+            }
+
 
 
             Console.Write("Введите второе имя: ");
             name2 = Console.ReadLine();
             Console.Write("Введите здоровье: ");
             buf = Console.ReadLine();
-            health2 = Convert.ToDouble(buf);
+            try
+            {
+                health2 = Convert.ToDouble(buf);
+            }
+            catch
+            {
+                Console.Write("Вы ввели некоректные данные");
+                return;
+            }
             Console.Write("Введите процент защиты: ");
             buf = Console.ReadLine();
-            armor2 = Convert.ToDouble(buf);
+            try
+            {
+                armor2 = Convert.ToDouble(buf);
+            }
+            catch
+            {
+                Console.Write("Вы ввели некоректные данные");
+                return;
+            }
 
             Console.WriteLine("Ваши данные приняты.");
 
@@ -43,12 +78,14 @@ namespace ConsoleBank
             {
                 Random random = new Random();
                 hit = 1 + random.Next() % 100;
+                Console.WriteLine("\nУрон равен: " + hit);
 
                 health1 -= hit / 100 * armor1;
                 Console.Write("\nЗдоровье первого гладиатора: " + health1);
 
                 Random random1 = new Random();
                 hit = 1 + random1.Next() % 100;
+                Console.WriteLine("\nУрон равен: " + hit);
 
                 health2 -= hit / 100 * armor2;
                 Console.Write("\nЗдоровье второго гладиатора: " + health2);
@@ -56,7 +93,7 @@ namespace ConsoleBank
                 if (health1 <= 0 && health2 <= 0)
                 {
                     Console.Write("\nОба гладиатора погибли");
-                    Console.Write("Количество ударов: " + countHits);
+                    Console.Write("\nКоличество ударов: " + countHits);
                 }
                 if (health1 <= 0)
                 {

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GladBrawl")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7bd9b6bab1280a1081782e65ded9748d1d86393c")]
 [assembly: System.Reflection.AssemblyProductAttribute("GladBrawl")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GladBrawl")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
